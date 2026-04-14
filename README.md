@@ -1,49 +1,49 @@
 # 🏡 Real Estate Website with Admin Panel
 
-## 📌 About the Project
+## About the Project
 
-This project is a full-stack real estate website built as part of an assignment. The idea was to recreate a given design and also build an admin panel so that the content of the website can be edited dynamically.
+This is a full-stack real estate website built as part of an assignment. The goal was to recreate a given UI and also build an admin panel to make the content editable.
 
-Instead of hardcoding everything, I focused on making the website **content-driven**, so that changes can be done from the UI itself without touching the code.
+Instead of hardcoding text, the website is designed to be **content-driven**, so updates can be made directly from the UI without touching the code.
 
 ---
 
-## 🚀 What I Built
+## What I Built
 
-### 👨‍💻 Frontend
+###  Frontend
 
-* A React-based website (using Vite)
+* React-based UI (using Vite)
 * Sections like Hero, About, Amenities, etc.
 * Clean layout similar to the reference design
-* Data is fetched from backend APIs instead of static content
+* Fetches data from backend APIs
 
 ---
 
-### 🔐 Admin Side
+### Admin Panel
 
-* Simple login system (as per assignment)
-* After login, an **Edit mode** can be enabled from the navbar
+* Simple login system (as required)
+* Edit mode toggle from navbar
 * Admin can update:
 
-  * Hero text
-  * Tags / headings
-  * Other sections (structure is reusable)
-* Changes are saved and reflected instantly
+  * Hero section text
+  * Tags and headings
+  * Other sections (scalable structure)
+* Changes reflect instantly after saving
 
 ---
 
-## 🔑 Admin Login
+##  Admin Login
 
 Email: [admin@gmail.com](mailto:admin@gmail.com)
 Password: 1234
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * **Frontend:** React (Vite)
 * **Backend:** Node.js + Express
-* **Database:** SQLite (using better-sqlite3)
+* **Database:** SQLite (better-sqlite3)
 * **Deployment:**
 
   * Frontend → Vercel
@@ -51,19 +51,19 @@ Password: 1234
 
 ---
 
-## ⚙️ How It Works (Simple Flow)
+##  How It Works
 
-1. Frontend calls API to get content
-2. Backend fetches data from database
-3. Data is rendered on UI
+1. Frontend fetches content using API
+2. Backend reads data from database
+3. Content is rendered on UI
 4. Admin logs in and enables edit mode
 5. Updates are sent via POST API
-6. Backend stores updated content
+6. Backend stores updated data
 7. UI reflects changes immediately
 
 ---
 
-## 📡 APIs Used
+##  API Endpoints
 
 * GET `/api/content/:section` → Fetch content
 * POST `/api/content/:section` → Update content
@@ -71,47 +71,94 @@ Password: 1234
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 real-estate-ui/
 │
 ├── frontend/ (React app)
 ├── backend/ (Node + Express server)
+├── screenshots/
+└── README.md
 
 ---
 
-## 🌍 Live Links
+## Live Links
 
 Frontend:
 👉 https://vignharta-real-estate.vercel.app/
 
 Backend:
-👉 https://real-estate-backend-1-g1l6.onrender.com/
+👉  https://real-estate-backend-1-g1l6.onrender.com/
 
 ---
 
-## ⚠️ Notes
+##  Notes
 
-* Backend is on Render free tier → may take ~30 seconds to wake up
-* Images are static (as required in assignment)
-* Only text content is editable from admin panel
-
----
-
-## ✅ What I Focused On
-
-* Making the UI dynamic instead of static
-* Keeping backend simple but scalable
-* Clean separation between frontend and backend
-* Smooth editing experience for admin
+* Backend is on Render free tier → may take ~30–50 seconds to wake up
+* Images are static (as per assignment)
+* Only text content is editable
 
 ---
 
-## 📌 Assignment Coverage
+## Screenshots
 
-This project covers all requirements mentioned in the assignment :
+### Homepage (Hero Section)
 
-* Real estate page layout
+Main landing section with dynamic heading and tags controlled from backend.
+
+![Hero Section](./screenshots/hero_section.png)
+
+---
+
+###  Admin Login
+
+Simple login interface for admin access.
+
+![Admin Login](./screenshots/adminlogin.png)
+
+---
+
+###  Edit Mode (CMS Functionality)
+
+Edit mode allows updating content directly from UI.
+
+![Edit Mode](./screenshots/edit_cms_sample.png)
+
+---
+
+###  About Section
+
+Displays project information with reusable structure.
+
+![About](./screenshots/about.png)
+
+---
+
+###  Amenities Section
+
+Shows available amenities with structured layout.
+
+![Amenities](./screenshots/amenities.png)
+
+---
+
+### Explore Section
+
+Additional visual section for extended UI layout.
+
+![Explore](./screenshots/explore.png)
+
+
+
+
+
+---
+
+## Assignment Detail requirements applied
+
+This project covers all requirements mentioned in the assignment:
+
+* Real estate page replication
 * Admin panel with login
 * Editable content
 * Full-stack implementation
@@ -119,19 +166,28 @@ This project covers all requirements mentioned in the assignment :
 
 ---
 
-## 🚀 If I Had More Time
+## What I Focused On
 
-* Add JWT authentication
-* Create proper admin dashboard
-* Add image upload functionality
-* Improve validations and error handling
-
----
-
-## 🙌 Final Thoughts
-
-This project helped me understand how to connect frontend and backend properly and how to build something that is not just static but actually usable and editable.
+* Making UI dynamic instead of static
+* Keeping backend simple and reusable
+* Clean separation of frontend and backend
+* Smooth admin editing experience
 
 ---
 
-Thanks for checking it out 🙂
+## Future Improvements
+
+* JWT authentication
+* Proper admin dashboard
+* Image upload support
+* Better validation and error handling
+
+---
+
+## Final Thoughts
+
+This project helped me understand how to build a complete full-stack application where frontend and backend work together, and how to make content editable in a structured way.
+
+---
+
+Thanks for checking it out!
